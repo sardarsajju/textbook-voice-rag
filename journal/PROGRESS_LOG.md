@@ -22,6 +22,10 @@ Master index of every session by date. Each date links to the complete, pin-to-p
 4. **React Walkie-Talkie UI:**
    - `server.py` — FastAPI backend exposing `/api/health`, `/api/voice`, and `/api/ask` (reuses `rag_db`, `ask.py`, and `voice_ask.py`).
    - `web/` — React 19 + Vite retro-modern Walkie-Talkie UI (`WalkieTalkie.jsx`, `App.jsx`, `audio.js`, `App.css`) with antenna, LED status, LCD waveform & latency bar, Hold/Tap PTT + `Space` shortcut, synthesized TX/roger chirps, Stop Audio interrupt button, voice picker, Replay buttons, Source Cards, and text fallback.
+5. **Saved Docs & Pushed to GitHub:**
+   - Created `journal/` (`2026-12-22.md`, `PROGRESS_LOG.md`, `COMMANDS.md`).
+   - Updated `.gitignore` to exclude `.env`, `.venv/`, `rag_db/`, `web/node_modules/`, `web/dist/`, `web/.vite/`, `*.pdf`, and `.vscode/`.
+   - Pushed project safely to GitHub!
 
 ### Key Lessons Learned
 - **RAG ≠ Training:** RAG searches your documents at question time instead of retraining model weights.

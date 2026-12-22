@@ -128,3 +128,36 @@ Then copy `.env.example` to `.env` and paste your `GEMINI_API_KEY`.
 | Walkie-Talkie says `Start server.py on port 8000` | Make sure Terminal 1 (`uvicorn server:app --reload --port 8000`) is running. |
 | `GEMINI_API_KEY is missing` | Open `.env` and make sure your key is pasted without extra quotes or spaces, then restart `uvicorn`. |
 | Want to leave Python virtual environment | Run `deactivate`. |
+
+---
+
+## 7. Git & GitHub Commands
+
+### First-Time Push (Already Done!)
+```bash
+cd /Users/mahaboobsajjadalishaik/AI
+git init -b main
+git status          # Confirm .env, .venv/, rag_db/, web/node_modules/, *.pdf are NOT listed!
+git add .
+git commit -m "Initial commit: Textbook RAG, voice bot, and Walkie-Talkie UI"
+git remote add origin https://github.com/<your-username>/<your-repo>.git
+git push -u origin main
+```
+
+### Everyday Updates (After Making Changes)
+```bash
+cd /Users/mahaboobsajjadalishaik/AI
+git status          # Always check what changed (never commit .env!)
+git add .
+git commit -m "Describe what you changed"
+git push
+```
+
+### Check What's Protected by `.gitignore`
+These stay on your Mac only and are **never** pushed to GitHub:
+- `.env` (contains your secret `GEMINI_API_KEY`)
+- `.venv/`, `rag_db/`, `__pycache__/`
+- `web/node_modules/`, `web/dist/`, `web/.vite/`
+- `*.pdf` (81 MB textbook — download from `d2l.ai` instead)
+- `.vscode/`
+
