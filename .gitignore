@@ -1,0 +1,17 @@
+.env
+.venv/
+rag_db/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Frontend dependencies & build output
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Large downloaded textbook PDF (download from d2l.ai instead of committing to Git)
+*.pdf
+
+# Local editor config
+.vscode/

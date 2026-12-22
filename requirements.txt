@@ -1,0 +1,10 @@
+google-genai>=1.0.0
+pymupdf>=1.24.0
+chromadb>=0.6.0
+python-dotenv>=1.0.0
+sounddevice>=0.4.6
+edge-tts>=6.1.0
+fastapi>=0.115.0
+python-multipart>=0.0.9
+
+
